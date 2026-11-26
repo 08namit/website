@@ -11,17 +11,181 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="landing">
+  <header class="landing">
     <h1>Namit Verma</h1>
     <p class="details">
       cs &amp; maths @ university of edinburgh
     </p>
 
     <ul class="nav">
-      <li><a href="about.html">about</a></li>
-      <li><a href="projects.html">projects</a></li>
-      <li><a href="contact.html">contact</a></li>
+      <li><a href="#about">about</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#awards">awards</a></li>
+      <li><a href="#contact">contact</a></li>
     </ul>
+  </header>
+
+  <main class="page">
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        Hello. I'm Namit, a first-year Computer Science &amp; Mathematics student at
+        <a href="https://www.ed.ac.uk">The University of Edinburgh</a>.
+      </p>
+      <p>
+        I like maths, building small tools that fix the problem in front of me,
+        and the space where technology meets finance.
+      </p>
+
+      <h3>Education</h3>
+      <ul class="entries">
+        <li>
+          The University of Edinburgh
+          <span class="year">2026 &ndash; 2030</span>
+          <p>BSc (Hons) Computer Science &amp; Mathematics.</p>
+        </li>
+        <li>
+          Mearns Castle High School
+          <span class="year">2020 &ndash; 2026</span>
+          <p>Advanced Highers: Mathematics, Mechanics, Physics, Computing (AAAA). Highers: 5 As. 1st in year for Advanced Higher Mathematics &amp; Mechanics (2026) and Higher Computing (2025).</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <h3>Roles</h3>
+      <ul class="entries">
+        <li>
+          Venture Scout, Edinburgh VenturePoint
+          <span class="year">Oct 2026 &ndash; now</span>
+          <p>Student venture capital group. Selected through a vetted application to find and assess the most promising student-led start-ups across Scotland; 5+ reviewed so far.</p>
+        </li>
+        <li>
+          Junior Analyst (TMT), EUTIC
+          <span class="year">Sep 2026 &ndash; now</span>
+          <p>Edinburgh University Trading and Investment Club. Co-wrote an equity research report on Adobe in a team of four, recommending a BUY, and built the comparable company analysis and DCF model behind the target price.</p>
+        </li>
+        <li>
+          Co-founder &amp; Finance Manager, The Case Studio
+          <span class="year">Aug 2025 &ndash; May 2026</span>
+          <p>Young Enterprise student start-up. Managed its finances, cut material costs by ~60% and took it to profitability.</p>
+        </li>
+      </ul>
+
+      <h3>Work Experience</h3>
+      <ul class="entries">
+        <li>
+          Aegon UK
+          <span class="year">Aug 2026</span>
+          <p>Technology.</p>
+        </li>
+        <li>
+          STMicroelectronics
+          <span class="year">Aug 2025</span>
+          <p>Optics &amp; photonics.</p>
+        </li>
+        <li>
+          Phoenix Group
+          <span class="year">Jun 2025</span>
+          <p>Life &amp; pensions.</p>
+        </li>
+        <li>
+          Grant Thornton UK
+          <span class="year">Oct 2024</span>
+          <p>Audit internship. Fast-tracked to an apprenticeship offer.</p>
+        </li>
+        <li>
+          Mott MacDonald
+          <span class="year">Oct 2023</span>
+          <p>Civil engineering.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul class="entries">
+        <li>
+          Catalyst
+          <span class="year">DurHack 2026</span>
+          <p>Team of two, 24 hours. Decentralised infrastructure that lets AI coding agents share context in real time and flags conflicting changes across developers as they happen.</p>
+        </li>
+        <li>
+          <a href="https://github.com/tiampatel/emagonid">Emagonid</a>
+          <span class="year">EdinburghAI 2026</span>
+          <p class="achievement">2nd of 39 teams on project score</p>
+          <p>"Flip the Script" challenge, team of four. The Chrome Dino game reversed: it runs backwards, the score counts down, and you control it with your body through the webcam, inverted, so you crouch to jump and jump to duck.</p>
+        </li>
+        <li>
+          <a href="https://github.com/08namit/adahack-2026-optiver">Carbon Portfolio Optimiser</a>
+          <span class="year">AdaHack 2026</span>
+          <p class="achievement">Top 3 in the Optiver challenge</p>
+          <p>Buys 100,000 tonnes of carbon credits as cheaply as possible, even though related projects tend to fail together. Our portfolio costs $178,924 and delivers 98.9% of the time. A disaster lab hits it with earthquakes and floods, then rebuilds it with the remaining budget.</p>
+        </li>
+        <li>
+          <a href="https://github.com/08namit/adahack-2026-janestreet">Green Route</a>
+          <span class="year">AdaHack 2026</span>
+          <p>Jane Street challenge. Compares car, bus, bike and walking on time, money and CO&#8322;, converted into hours of your life per year.</p>
+        </li>
+        <li>
+          <a href="https://github.com/08namit/smart-calendar">Smart Calendar</a>
+          <span class="year">2025 &ndash; 2026</span>
+          <p>Advanced Higher project. A command-line calendar that ranks tasks by duration, due date and difficulty, fits them around fixed commitments, and re-sorts everything on each change. Stored in SQLite.</p>
+        </li>
+        <li>
+          <a href="https://github.com/08namit/doubleprint">doubleprint</a>
+          <span class="year">Apr 2025</span>
+          <p>Splits a PDF into odd and even pages so a single-sided printer can print double-sided.</p>
+        </li>
+        <li>
+          Food Waste App Concept
+          <span class="year">Mar 2025</span>
+          <p>JPMorgan GenerationTech. App concept, architecture and wireframes for tackling local food waste, pitched to JPMorgan engineers.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="awards">
+      <h2>Awards</h2>
+      <ul class="entries">
+        <li>
+          G-Research &times; QuantSoc Trading Competition
+          <span class="year">Nov 2026</span>
+          <p class="achievement">1st place</p>
+        </li>
+        <li>
+          Marshall Wace &times; CompSoc System Design Challenge
+          <span class="year">Nov 2026</span>
+          <p class="achievement">1st place</p>
+        </li>
+        <li>
+          N&aacute;boj Senior Mathematics Challenge
+          <span class="year">Mar 2026</span>
+          <p class="achievement">Finalist</p>
+          <p>Top 3 of all Glasgow teams.</p>
+        </li>
+        <li>
+          UKMT Senior Mathematical Challenge
+          <span class="year">Oct 2024</span>
+          <p class="achievement">Gold</p>
+          <p>Best in school.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is on LinkedIn.</p>
+      <ul class="entries">
+        <li><a href="https://www.linkedin.com/in/08namit">linkedin</a> <span class="year">/in/08namit</span></li>
+        <li><a href="https://github.com/08namit">github</a> <span class="year">/08namit</span></li>
+      </ul>
+    </section>
+
   </main>
 </body>
 </html>
